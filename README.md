@@ -1,44 +1,61 @@
-NeuroLearn 📚🧠
-NeuroLearn is an AI-powered educational application designed to assist children in their studies. It offers dynamic learning aids like flashcards, topic revisions, MCQs, video and course recommendations, and an integrated to-do manager. NeuroLearn makes studying interactive, personalized, and efficient, helping students grasp concepts faster and stay organized.
+# 🧠📚 NeuroLearn
 
-⚡ Features
-Flashcards on Demand 🔖: Instantly generate flashcards for any asked topic to simplify learning.
-Important Topic Revision 📚: Get a curated list of must-know points for effective revision.
-MCQ Generation ❓: Practice with AI-generated multiple-choice questions for better preparation.
-Smart Recommendations 🎯: Get personalized YouTube video links and course suggestions for deeper understanding.
-Built-in To-Do Manager 🗒️: Stay on top of tasks with an easy-to-use in-app task organizer.
-AI-Enhanced Learning 🤖: Leveraging cutting-edge AI to make studying more engaging and tailored to individual needs.
-🛠 Tech Stack
-Flutter 📱: Cross-platform mobile app development for an intuitive user experience.
-Spring Boot 🚀: Robust backend APIs for handling core logic and user management.
-LangChain 🧠: Powers the AI-driven content generation and smart recommendations.
-Docker 🐳: Containerized deployment for scalability and easy environment management.
-MySQL 🗄️: Reliable and efficient database to store user data, flashcards, tasks, and recommendations.
-🚀 Getting Started
-Clone the repository:
+NeuroLearn is an AI-powered educational application designed to assist children in their studies. It offers dynamic learning aids like flashcards, topic revisions, MCQs, video and course recommendations, and an integrated to-do manager.
 
-git clone https://github.com/TanishaMehta17/Neuro-Learn
-Flutter Setup:
+NeuroLearn makes studying interactive, personalized, and efficient, helping students grasp concepts faster and stay organized.
 
+---
+
+## ⚡ Features
+
+- 🔖 **Flashcards on Demand** – Instantly generate flashcards for any topic.
+- 📚 **Important Topic Revision** – Get curated must-know points for quick revision.
+- ❓ **MCQ Generation** – Practice with AI-generated multiple-choice questions.
+- 🎯 **Smart Recommendations** – Personalized YouTube videos and course suggestions.
+- 🗒️ **Built-in To-Do Manager** – Organize tasks within the app.
+- 🤖 **AI-Enhanced Learning** – AI-powered content generation and personalization.
+
+---
+
+## 🛠 Tech Stack
+
+- **Flutter 📱** : Cross-platform mobile app development.
+- **Spring Boot 🚀** : Backend APIs and business logic.
+- **LangChain 🧠** : AI-driven content generation and recommendations.
+- **Docker 🐳** : Containerized deployment for scalability.
+- **MySQL 🗄️** : Database to store user data, flashcards, tasks, and recommendations.
+
+---
+
+# 🚀 Getting Started
+
+### 1. Clone the repository:
+
+```bash
+https://github.com/psan3453/NeuroLearn-Edtech
+```
+### 2. Flutter Setup::
+
+```bash
 flutter pub get
 flutter run
-Spring Boot Setup:
+```
 
+### 3. Spring Boot Setup:
+```bash
 cd NeuroLearn/backend
 ./mvnw spring-boot:run
-Docker Setup (Optional):
+```
+### 4. Docker Setup (Optional):
 
+```bash
 docker-compose up --build
-Database Setup:
+```
+### 5. Database Setup:
 
 Ensure MySQL is running.
-Update environment variables if needed.
-🤝 Contributing
-We welcome contributions to NeuroLearn! To contribute:
 
-Fork the repository.
-Create a new branch for your feature or fix.
-Make your changes and ensure they follow project guidelines.
-Commit your changes with clear messages.
-Push to the branch on your fork.
-Open a pull request for review.
+Update environment variables if needed.
+
+Create the required database schema.
+
